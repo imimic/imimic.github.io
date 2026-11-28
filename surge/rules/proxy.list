@@ -7,6 +7,11 @@ DOMAIN-SUFFIX,bambulab.com
 DOMAIN-SUFFIX,makerworld.com
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,theclub.com.hk
+# > Cloudflare
+IP-ASN,13335,no-resolve
+# > Google
+IP-ASN,15169,no-resolve
+# > Microsoft
 IP-ASN,8075,no-resolve
 # > Tailscale
 DOMAIN-SUFFIX,tailscale.com
