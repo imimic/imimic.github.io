@@ -7,6 +7,7 @@ DOMAIN-SUFFIX,bambulab.com
 DOMAIN-SUFFIX,makerworld.com
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,theclub.com.hk
+IP-ASN,8075,no-resolve
 # > Tailscale
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
