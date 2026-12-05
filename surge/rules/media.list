@@ -47,6 +47,7 @@ DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hbo.com.c.footprint.net
 DOMAIN-SUFFIX,hbo.com.edgesuite.net
 DOMAIN-SUFFIX,hbo.map.fastly.net
+DOMAIN-SUFFIX,hbogo.com
 DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomaxcdn.com
@@ -62,11 +63,17 @@ DOMAIN,d27xxe7juh1us6.cloudfront.net
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
 DOMAIN,msh.amazon.co.uk
 DOMAIN,static.siege-amazon.com
-DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonvideo.com
 DOMAIN-SUFFIX,amazonprimevideos.com
+DOMAIN-SUFFIX,atv-ext-eu.amazon.com
+DOMAIN-SUFFIX,atv-ext-fe.amazon.com
+DOMAIN-SUFFIX,atv-ext.amazon.com
+DOMAIN-SUFFIX,atv-ps-eu.amazon.co.uk
+DOMAIN-SUFFIX,atv-ps-eu.amazon.com
+DOMAIN-SUFFIX,atv-ps-fe.amazon.co.jp
+DOMAIN-SUFFIX,atv-ps-fe.amazon.com
 DOMAIN-SUFFIX,atv-ps.amazon.com
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,fls-na.amazon.com
@@ -74,6 +81,7 @@ DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,ssl-images-amazon.com
+DOMAIN-SUFFIX,video.a2z.com
 DOMAIN-KEYWORD,amazon.akamaized.net
 DOMAIN-KEYWORD,amazon.fastly-edge.com
 # > Bahamut Anime
