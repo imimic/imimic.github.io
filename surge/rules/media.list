@@ -63,6 +63,7 @@ DOMAIN,d27xxe7juh1us6.cloudfront.net
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
 DOMAIN,msh.amazon.co.uk
 DOMAIN,static.siege-amazon.com
+DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonvideo.com
@@ -81,7 +82,6 @@ DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,pv-cdn.net
 DOMAIN-SUFFIX,ssl-images-amazon.com
-DOMAIN-SUFFIX,video.a2z.com
 DOMAIN-KEYWORD,amazon.akamaized.net
 DOMAIN-KEYWORD,amazon.fastly-edge.com
 # > Bahamut Anime
